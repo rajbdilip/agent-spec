@@ -107,11 +107,13 @@ Bind applicable [patterns](Patterns.md) at reviewed revisions.
 
 ## 17. Work decomposition
 
+> For the optional inline check, write `Entry · inputs` or `WU-01 · inputs` in the second column. Copy the BV rows, including evidence, into section 18. For by-reference behaviour, use the manual trace. See the [two-file example](../07-skills/Verification-scripts.md).
+
 Use the [decomposition standard](../05-work-decomposition/Standard.md) and [unit template](../05-work-decomposition/Unit.md). Give the size rationale separately from risk. Group large deliveries by workstream. Include a final check of the combined candidate.
 
 | Unit and owner | Depends on and inputs | Rules, permitted paths and procedure | Deliverable and invariant | Checks and evidence destination |
 | --- | --- | --- | --- | --- |
-| WU-01 · [owner] | [none or earlier IDs, pins and entry criteria] | R1 · [paths, pattern, skill] | [specific change or proof] | BV1 TV1 · [selectors and artifact location] |
+| WU-01 · [owner] | Entry · [pins and entry criteria] | R1 · [paths, pattern, skill] | [specific change or proof] | BV1 TV1 · [selectors and artifact location] |
 
 | Unit | Exit criterion | Stop condition | Checkpoint and restart check |
 | --- | --- | --- | --- |

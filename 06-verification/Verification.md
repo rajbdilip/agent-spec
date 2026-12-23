@@ -56,7 +56,7 @@ Only include applicable checks in the assignment. Record the reason for excludin
 
 ## Translate a checklist into repository operations
 
-A logical ID does not select a real test. Here is a **fictional worked registry entry** showing what the service team supplies in live use. These names are illustrative. No repository or scripts are bundled.
+A logical ID does not select a real test. Here is a **fictional worked registry entry** showing what the service team supplies in live use. These names are illustrative. The kit contains no target application or application test runner. The [optional evidence comparison](../07-skills/delivery-evidence-review-skill/references/Evidence-inputs.md) inspects supplied test records only.
 
 | Field | Binding for TV1 |
 |---|---|

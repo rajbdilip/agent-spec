@@ -68,6 +68,7 @@ The case index leads to every case record. The results page links to each of the
 
 ## 07 · Skills
 
+- [Verification-scripts.md](../07-skills/Verification-scripts.md) · Optional offline checks, inputs, examples and tests
 - [README.md](../07-skills/README.md) · Seven procedures, two everyday drafting paths
 - [agent-spec-generation-skill/SKILL.md](../07-skills/agent-spec-generation-skill/SKILL.md) · Generate the implementation input · 2.0.0
 - [agent-spec-verification-skill/SKILL.md](../07-skills/agent-spec-verification-skill/SKILL.md) · Verify readiness · 2.0.0
@@ -88,6 +89,7 @@ The case index leads to every case record. The results page links to each of the
 - [Independent-receipt.md](../09-evaluations/Independent-receipt.md) · Separate grading exercise · H-61
 - [Intake-case.md](../09-evaluations/Intake-case.md) · NC-44 · Trial intake · lab
 - [Results.md](../09-evaluations/Results.md) · What happened when Codex applied the seven skills
+- [Script-results.md](../09-evaluations/Script-results.md) · Separate mechanical test results and limitations
 - [Suite.md](../09-evaluations/Suite.md) · Repeatable skill evaluation · facilitator copy
 
 ## 10 · Research

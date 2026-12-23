@@ -12,6 +12,10 @@ Keep the full folder tree available in a read-only context. Refer to the precise
 | 5 | [agent-spec-verification-skill](agent-spec-verification-skill/SKILL.md) | Independent Engineer or QA tests the plan, dependencies and required observers |
 | After delivery | [delivery-evidence-review-skill](delivery-evidence-review-skill/SKILL.md) | QA assesses candidate-specific observations and reports a human review decision |
 
+## Optional local checks
+
+The [four verification scripts](Verification-scripts.md) supplement intake, feature, agent plan and evidence review. They are independent of the client. Use a trusted checkout only where local execution is allowed. Explain findings against the source. If the files, environment or format do not support the check, continue with the manual procedure and disclose the limitation. Each check is advisory. The same independent decisions apply either way.
+
 ## Composition
 
 **BA session** · Start at 2. It uses 1 on the supplied intent and 3 on the draft. In a client without skill invocation, explicitly read the indicated instructions in sequence in the same author context. Apply the checks, keep a change record and make at most one supported correction pass before handing gaps to a person. An existing full BRD can be submitted directly.

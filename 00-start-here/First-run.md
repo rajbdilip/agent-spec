@@ -2,6 +2,8 @@
 
 Choose one task below in a new session. For a guided session provide the extracted kit and the named instruction file. For an assessment use only the selected material in the [blind session protocol](../09-evaluations/Suite.md). Keep the external task read-only. A skill is a procedure here. Any client that can read Markdown can be given the procedure directly. If the client cannot follow file links, supply the referenced pages as explicit inputs. Missing required source text must be disclosed.
 
+These sessions work entirely in Markdown. After forming your own view of the sources, you may try a [read-only check](../07-skills/Verification-scripts.md) if local execution is allowed. Skip scripts for a manual baseline.
+
 ## Five short sessions
 
 1. **BA intake.** “Use [the intake verifier](../07-skills/business-intent-verification-skill/SKILL.md) in LAB on [NC-44](../09-evaluations/Intake-case.md). Assess M1 and M0 separately. Distinguish a missing outcome from an unanswered policy question. Do not write or contact anyone.”

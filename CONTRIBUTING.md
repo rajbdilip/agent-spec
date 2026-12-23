@@ -1,6 +1,6 @@
 # Contributing to Agent Spec Kit
 
-Start with [the maintenance guide](AGENTS.md). The kit consists of portable Markdown procedures, templates, worked examples and static diagrams. No build or agent installation is required to review the material.
+Start with [the maintenance guide](AGENTS.md). The kit consists of portable Markdown procedures, templates, worked examples, static diagrams and optional read-only checks. No build or agent installation is required to review the material.
 
 ## Propose a change
 
@@ -13,6 +13,7 @@ Use a branch based on current main. Keep unrelated formatting and generated file
 | A rule or form | Full and Lite templates, authoring guidance, independent checks and at least one worked case |
 | A skill | Inputs, stopping conditions, handoff, role boundaries and the affected [evaluation cases](09-evaluations/Suite.md) |
 | A case | Rules, business and technical checks, work units, evidence plan and its four worked results in `outputs/` |
+| A verification script | [Input contract and test command](07-skills/Verification-scripts.md), manual fallback, adverse cases and [test record](09-evaluations/Script-results.md) |
 | A workflow | [Role table](01-operating-model/Roles.md), editable [sequences](01-operating-model/Workflow.md), image exports and entry points |
 
 ## Before opening a pull request

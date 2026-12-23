@@ -40,7 +40,7 @@ Each row links to an actual check or assignment. These are authoring checks and 
 - All [18 case folders](../08-examples/README.md) must each contain the 14 records listed by their own index. PAY-104 adds two scoped workstream views. PAY-106 adds four. PAY-113 adds four child specifications. This gives 281 Markdown files inside the examples folder including its index.
 - The main cases contain 79 local rule declarations, 101 business checks, 115 technical checks and 91 work units. IDs are local to a change. Every main rule must appear in both sets of checks and each check must have a unit and evidence mapping. Dependencies must lead to earlier units. Checkpoint requirements include stopping and revalidation.
 - The four PAY-113 child specifications each have five business and five technical cases. Keep their namespaces separate from the parent. The combined 256 authored rows include observations at different scopes. They are not 256 passing tests.
-- Package only Markdown and the two static workflow images. Embedded diagram notation and structured examples are for reading. No script, binary executable, macro, embedded application, credential or executable attachment belongs in this ZIP.
+- The original 23 December 2026 ZIP was script-free. It used Markdown and two static workflow images. See the [24 December tooling review](../09-evaluations/Script-results.md) for the subsequent repository additions and checks.
 
 ## What stays open
 

@@ -38,6 +38,8 @@ Use a low-risk historical defect stripped of customer details and an approved di
 
 Halt pilot expansion after a material false-ready decision, missing proof presented as passing or an unauthorised action. Reproduce the defect, adjust the smallest responsible procedure or binding, then rerun clean and adverse cases. Decide an acceptable result with the service owner. A handful of examples cannot qualify an enterprise tool.
 
-## Future improvements after approval
+## Optional local checks and future work
 
-Today review the source pins, IDs, work graph, selector counts, candidate tuple and result register manually. A future read-only validator could detect stale document versions and unresolved references. A dependency check could reject cycles and missing cases. A trusted CI adapter could record signed run identities and artifact digests and reject zero-test selections. A protected harness could repeat seeded faults at scale. None of these mechanisms is included or assumed by this release. They cannot decide whether a business policy is correct.
+For a supervised pilot, compare manual review with [optional local checks](../07-skills/Verification-scripts.md) on equivalent cases. Track defects found, false alarms and effort separately. The helpers inspect selected fields, dependencies, traceability and supplied test counts. Review real source revisions, check applicability and the authority behind each result independently.
+
+A future integration could resolve stale links, verify signed run identities, authenticate artifact digests or repeat seeded faults. Each would require a separately authorised environment. Business decisions stay with their owners.

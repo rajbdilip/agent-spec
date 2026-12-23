@@ -54,6 +54,8 @@
 
 ## 8. Business rules
 
+> For the optional field check, use one bold rule ID per line and the five-column business verification table. See [supported layouts](../07-skills/Verification-scripts.md).
+
 **R1** [When the named actor takes an action under specified conditions, state the exact outcome, boundary, priority over competing rules and prohibited effect.]
 
 **R2** [State one independently reviewable exception, invariant or preserved behaviour. Add stable IDs for further obligations.]

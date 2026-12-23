@@ -12,7 +12,7 @@ Turn a business request into a specification a coding agent can implement, verif
 
 ## How to use the kit
 
-Open the repository or extract the complete download. Keep the directory structure so the relative links work. The two workflow diagrams have editable UML text and PNG copies. Nothing needs installing to read or follow the procedures. No bundled scripts, command runner or custom client is required.
+Open the repository or extract the complete download. Keep the directory structure so the relative links work. The two workflow diagrams have editable UML text and PNG copies. Nothing needs installing to read or follow the procedures. Four [optional verification scripts](07-skills/Verification-scripts.md) use Python 3.10+ and its standard library. They flag missing fields, mismatched checks, work-plan errors and inconsistent test evidence. Every decision still requires the full review.
 
 1. **Business and BA** · Supply [the original intent](02-business-intent/Intent.md) or an existing BRD. The BA checks if the problem is clear enough to investigate. A missing policy choice goes to its owner.
 2. **BA and peer** · Draft one [Feature Spec](03-feature-spec/Feature-Spec.md) from the intent, applicable KB and recorded decisions. A peer challenges examples, exclusions, failure paths and preserved behaviour before FEATURE READY.
@@ -28,6 +28,7 @@ Each worked case keeps its source material and specifications at the top level. 
 
 | Goal | Start here |
 |---|---|
+| Try the local checks | [Commands and sample inputs](07-skills/Verification-scripts.md) · [Tests and limits](09-evaluations/Script-results.md) |
 | Use a skill today | [Five guided sessions](00-start-here/First-run.md) |
 | Explain the process or move it into Confluence | [Two UML sequences and editable sources](01-operating-model/Workflow.md) · [decision rights](01-operating-model/Roles.md) |
 | Fix a small defect | [PAY-101 · wrong payment status](08-examples/PAY-101/Agent-Spec.md) |
@@ -42,6 +43,8 @@ Each worked case keeps its source material and specifications at the top level. 
 23 December 2026 · Standalone specification kit. The 18 synthetic changes include 91 work units and 216 main verification rows. Four child specifications add 40 locally scoped checks. The examples start with no execution grants. Their readiness notes are answer keys. Their PRs demonstrate a hold with uncollected evidence. Use [the evaluation receipts](09-evaluations/Results.md) to see simulated pass and failure decisions separately.
 
 The kit separates business and engineering decisions, divides work into verifiable units and distinguishes author checks, independent review and observed results. Teams can use their own delivery tools and patterns. All example policies, responsibilities and permissions are fictional. No particular organisation, implementation platform or agent is required.
+
+24 December 2026 · Optional tooling added on the main branch. The 2.0.0 templates and worked scenarios retain their original scope.
 
 ## Contributing and licence
 

@@ -4,6 +4,8 @@
 
 [Repeat the evaluation](Suite.md) · [Whole-kit review](../00-start-here/Quality-review.md) · [Pilot design](../11-adoption/Pilot.md)
 
+The original sessions predate the optional helpers. See the [separate script results](Script-results.md) for the later mechanical checks.
+
 ## Method and what counts
 
 Each session started without the authoring chat. Sessions shared a workspace. Reviewers received the selected procedures, input records and scope. Isolation was by task instructions and selected inputs, with no claim of filesystem separation. Some sessions covered more than one procedure or condition. Authors could check their own work but could not issue their own final grant. Each linked record below is an actual session output, retained with relative links adapted for this archive. Outputs are evaluation evidence and may contain imperfect wording, extra assumptions or references to earlier exercises. The normative procedures are [here](../07-skills/README.md).

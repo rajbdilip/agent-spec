@@ -1,0 +1,29 @@
+{
+  "candidate": {
+    "repository": "lab-retry",
+    "feature": "F1",
+    "spec": "A1",
+    "graph": "D1",
+    "base": "B1",
+    "head": "H8",
+    "merge": "M8",
+    "dependencies": "deps-3",
+    "fixture": "empty-2"
+  },
+  "checks": [
+    {
+      "id": "LAB/WU1/BV1",
+      "selector": "journal.replay",
+      "environment": "lab-qa",
+      "producer": "lab-observer",
+      "selected": 1
+    },
+    {
+      "id": "LAB/WU1/TV1",
+      "selector": "race.bothOrders",
+      "environment": "lab-integration",
+      "producer": "lab-runner",
+      "selected": 2
+    }
+  ]
+}

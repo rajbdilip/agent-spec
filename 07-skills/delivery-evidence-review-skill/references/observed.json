@@ -1,0 +1,58 @@
+{
+  "results": [
+    {
+      "id": "LAB/WU1/BV1",
+      "candidate": {
+        "repository": "lab-retry",
+        "feature": "F1",
+        "spec": "A1",
+        "graph": "D1",
+        "base": "B1",
+        "head": "H8",
+        "merge": "M8",
+        "dependencies": "deps-3",
+        "fixture": "empty-2"
+      },
+      "selector": "journal.replay",
+      "environment": "lab-qa",
+      "producer": "lab-observer",
+      "run": "lab-run-1",
+      "status": "PASS",
+      "selected": 1,
+      "executed": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "actual": "One admission after replay and journal drain",
+      "artifact": "lab-journal-1",
+      "integrity": "lab-attestation-1"
+    },
+    {
+      "id": "LAB/WU1/TV1",
+      "candidate": {
+        "repository": "lab-retry",
+        "feature": "F1",
+        "spec": "A1",
+        "graph": "D1",
+        "base": "B1",
+        "head": "H8",
+        "merge": "M8",
+        "dependencies": "deps-3",
+        "fixture": "empty-2"
+      },
+      "selector": "race.bothOrders",
+      "environment": "lab-integration",
+      "producer": "lab-runner",
+      "run": "lab-run-2",
+      "status": "PASS",
+      "selected": 2,
+      "executed": 2,
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "actual": "One transfer in each arrival order",
+      "artifact": "lab-races-2",
+      "integrity": "lab-attestation-2"
+    }
+  ]
+}

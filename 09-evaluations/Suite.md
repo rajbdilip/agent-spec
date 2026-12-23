@@ -2,6 +2,12 @@
 
 Use [the results](Results.md) for observed development trials. The list below is a proposed regression suite for any approved client. Some rows reproduce trials. Others extend coverage and have no recorded result yet. Evaluate a decision on its specific evidence, separately from whether the output follows the template.
 
+## Optional tooling evaluation
+
+Use the [documented test command](../07-skills/Verification-scripts.md) on a separate trusted checkout. Require clean controls to return 0, planted discrepancies to return 1 and unreadable or unsupported inputs to return 2. Inspect each diagnostic and confirm the source files were unchanged. Record skips, failures and repairs in [the results](Script-results.md).
+
+For a skill comparison, isolate the manual and assisted sessions. Use equivalent held-out examples and independent reviewers. Give the assisted session the reviewed helper and required inputs only. Keep worked outputs and test code outside both contexts. Seed one omission detectable from the fields and one plausible error repeated consistently throughout. Grade the first decision, false holds, misses and time separately. A passing script suite cannot stand in for this comparison.
+
 ## Blind session protocol
 
 1. The facilitator chooses an input and records its revision, the procedure version, available operations and expected outcome before the run. Start a fresh read-only session with only the named input, the procedure and its necessary generic supporting material. If the client reads other files automatically, copy the selected inputs to a separate approved location preserving relative paths. Hide this page, Results, observations, authored answers, reviewer notes and any prior verdict for the subject. Keep relevant source decisions provided to the role.
