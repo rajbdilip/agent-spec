@@ -1,0 +1,34 @@
+# PAY-103 · Technical Context
+
+**Filter payment history by debit or credit**  
+[Case index](README.md) · LAB 2.0.0 · 07 / 14
+
+### T1 · engineering facts and limits
+
+Revision `r1` · Small enhancement · Medium risk. An incorrect total can disclose activity from another account or cause a reconciliation analyst to miss entries.
+
+**LAB exercise**. The cash management product owner owns the search rules, the payment history lead owns the API and query, and an independent reconciliation QA analyst owns acceptance. Sign-offs are simulated. No actual access is granted. Start from the independent `payment-history@lab-v1` fixture.
+
+This document contains the complete relevant extract of `ACTIVITY-SEARCH@2`. Follow the [Lab rules](../../06-verification/Delivery.md) and [Patterns](../../04-agent-spec/Patterns.md). Extend the existing API and its contract. Exclude channel screens, exports, changes to the booking model, backfills, indexes and new permissions.
+
+**Baseline and scope** · The history team owns payment-history@lab-v1. The existing GET ignores direction and the MariaDB adapter counts and pages separately. Change api/history.yaml, the HTTP, search and MariaDB paths named in the plan, and the corresponding history tests. Keep the existing tenant and account index, access policy and booking writes untouched.
+
+**Size** · S because this is a small behaviour change or extraction with a regression boundary. Risk is assessed separately from size.
+
+### Architecture, interfaces, data and failure handling
+
+Use `JAVA-CLEAN@1` (java-spring-clean-architecture), `HTTP@1` and `SQL-CHANGE@1` for read queries only. The history team owns `api/history.yaml`, `src/main/java/bank/history/` under `adapter/in/http/`, `application/search/` and `adapter/out/mariadb/`, and `src/test/java/bank/history/`. The current endpoint ignores direction. Add an optional enum to the query contract and pass it through both the list and count operations.
+
+`GET /v1/accounts/A/payments?direction=CREDIT&page=0&size=2` returns 200 with exactly `{"items":[{"id":"E04","direction":"CREDIT"},{"id":"E03","direction":"CREDIT"}],"total":3,"page":0,"size":2}`. Existing zero-based page and size defaults are 0 and 20. Page accepts 0–10000 and size 1–100 as unsigned decimal integers. Reject invalid or repeated paging fields with 400 `INVALID_PAGE`. Error JSON contains only `code`. Check identity (401 `UNAUTHENTICATED`), account access (404 `ACCOUNT_NOT_FOUND` for missing or inaccessible accounts), paging, then direction, in that order.
+
+Bind the optional predicate on the persisted non-null `payment_entry.direction` column. Preserve the tenant and account restrictions and order by `booked_at` descending, then `entry_id` descending. Execute count and list in one read-only MariaDB repeatable-read snapshot. Return 503 `HISTORY_UNAVAILABLE` on either query failure. Keep existing access audits. No raw user input in query text or logs.
+
+### Harness and delivery boundary
+
+Run the existing history contract and MariaDB suites. Add duplicate-parameter requests and a two-connection barrier test. Demonstrate the unfiltered baseline failure in BV1 before editing. Run all rows against fresh fixtures. QA computes expected lists by hand from the seven bookings. Removing the direction predicate from count alone must fail BV1. Stop on nullable or noncanonical stored directions, an unexpected pagination contract or a required schema change. Include sanitised binds, per-row evidence hashes, API diff and build digest in the PR. Exclude tokens and real account numbers.
+
+**Test context** · [Business fixtures](Business-Checks.md) apply alongside [technical fixtures](Technical-Checks.md). [Shared operations](../../06-verification/Delivery.md) bind the named checks to the lab. Do not infer access to a real application.
+
+---
+
+Next · [Agent Spec](Agent-Spec.md)
